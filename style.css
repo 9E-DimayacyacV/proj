@@ -1,7 +1,12 @@
-body{
-    background-image: url(bg.png);
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-}
+
+    body {
+            background-image: url("bg.png") !important;
+            background-size: cover !important;
+            background-repeat: no-repeat !important;
+            background-position: center !important;
+            background-attachment: fixed !important;
+        }
+
 
 .navbar-brand img{
     width: 60px;
